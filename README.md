@@ -93,19 +93,6 @@ média da própria série no treino), o que torna os erros comparáveis entre
 séries de escalas muito diferentes — de uma fonte de R$ 10 mil a uma de
 R$ 1 bilhão.
 
-### 4. Compilar o artigo
-
-```bash
-cd paper
-pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
-```
-
-**Atenção:** o template oficial da SBC (`sbc-template.sty`, `sbc.bst`) não
-está incluído aqui — baixe em https://www.sbc.org.br/documentos-e-arquivos/
-e coloque na pasta `paper/` antes de compilar. A figura de metodologia
-(Figura 1, `figs/ENIAC 2026.pdf`) também ainda não foi recuperada; sem ela a
-compilação falha nessa figura especificamente — é o único gap conhecido de
-reprodutibilidade deste repositório.
 
 ## Sobre os dados
 
@@ -122,8 +109,7 @@ truncada.
 
 ## Citação
 
-Se este trabalho for útil para sua pesquisa, considere citar o artigo (dados
-de publicação a confirmar após apresentação no ENIAC).
+Se este trabalho for útil para sua pesquisa, considere citar o artigo: https://sol.sbc.org.br/index.php/eniac/article/view/46898
 
 ## Licença
 
